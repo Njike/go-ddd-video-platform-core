@@ -1,0 +1,1 @@
+# go-ddd-video-platform-core
